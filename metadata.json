@@ -1,0 +1,6 @@
+{
+  "name": "SmartScan AI",
+  "description": "Enterprise-grade smart document scanner and Gemini-powered analyzer with offline vault, local biometrics, and AES-256 GCM encryption.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
